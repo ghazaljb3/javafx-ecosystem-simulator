@@ -1,5 +1,7 @@
 # Ecosystem Simulator
 
+[![Java CI](https://github.com/ghazaljb3/javafx-ecosystem-simulator/actions/workflows/ci.yml/badge.svg)](https://github.com/ghazaljb3/javafx-ecosystem-simulator/actions/workflows/ci.yml)
+
 An interactive predator-prey ecosystem simulation built with Java 17 and JavaFX.
 
 The application models plants, herbivores and carnivores on a configurable board. Each simulated day follows deterministic action rules for growth, eating, movement and energy loss, while the graphical interface displays the board and current population.
