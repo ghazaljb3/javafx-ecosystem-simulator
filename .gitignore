@@ -1,0 +1,11 @@
+target/
+build/
+tmp-tests/
+.idea/
+*.iml
+.classpath
+.project
+.settings/
+.vscode/
+.DS_Store
+*.log
